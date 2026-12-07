@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
+<?xml-model href="tei_all.dtd" type="application/xml-dtd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>
+            <title xml:lang="ta">Akanāṉūṟu</title> <num>294.1</num>. <persName xml:lang="ta"><lem wit="#NL #C7 #C9 #G1 #G2 #RK">kaḻārk</lem><app><rdg wit="#C1 #C5">kiḻār</rdg><rdg wit="#C6">kīḻār</rdg><rdg wit="#C2 #C3">kiḻāṟ</rdg></app> kīraṉeyiṟṟiyār</persName>
+        </title>
+      </titleStmt>
+      <publicationStmt><p/></publicationStmt>
+      <sourceDesc>
+        <msDesc xml:lang="en">
+          <msIdentifier>
+          </msIdentifier>
+           <msContents>
+            <summary><p></p>
+            </summary>
+          </msContents>
+        </msDesc>
+        <!--listWit n="1"></listWit>
+        <listWit n="2"></listWit-->
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc><change/></revisionDesc>
+
+  </teiHeader>
+  <text xml:lang="ta" type="edition">
+    <body>
+
+        <div xml:id="AN294.1-kilavi">
+          <p type="edition">paruva varaviṉkaṇ vaṟpuṟuttun tōḻikkut talaimakaḷ colliyatu.</p>
+          <p type="translation" xml:lang="en">What SHE said to the confidante who comforted [her] during the coming of the season.</p>
+        </div>
+        <div rend="parallel">
+      <lg xml:id="AN294.1">
+        <l>maṅkuṉ māmaḻai viṇṇatirpu muḻaṅkit</l>
+        <l>tuḷḷuppeyal poḻinta piṉṟaip pukaiyuṟaip<anchor n="1"/></l>
+        <l>puḷḷinuṇ ṭuvalai pūva<supplied>ka</supplied> niṟaiyak</l>
+        <l>kātalarp pirinta kaiyaṟu makaḷir</l>
+        <l>nīrvār kaṇṇiṟ karuviḷai malarat</l>
+        <l>tuyttalaip pūviṉ puta<supplied>liva rīṅ</supplied>kai</l>
+        <l>neyttōyt taṉṉa nīrnaṉai yantaḷi</l>
+        <l>riruvaki riruḷi ṉīri<supplied>ya</supplied> tuyalvara</l>
+        <l>vavaraip paimpūp payila vakalvayiṟ</l>
+        <l>katirvār kāyneṟ kaṭkiṉi <supplied>ti</supplied>ṟaiñcac</l>
+        <l>citartiṉait tūṅku maṟcira varaināṭ</l>
+        <l>kāyciṉa vēntaṉ pācaṟai nīṭi</l>
+        <l>nannō yaṟiyā vaṟaṉi lāḷa</l>
+        <l>rinnilai kaḷaiya varukuvar kolleṉa</l>
+        <l>vāṉā teṟitarum vāṭaiyoṭu</l>
+        <l>nōṉēṉ ṟōḻiyeṉ ṟaṉimai yiṉāṉē.</l>
+      </lg>
+      <lg type="translation" xml:lang="en">
+        <l corresp="1">“While the clouds thunder, shaking the sky with great rain,</l>
+        <l corresp="2">while mist stays after pounding rain has flowed,</l>
+        <l corresp="3">[and] flower interiors fill with spray fine [as] dots,</l>
+        <l corresp="5">while the Karuviḷai blossoms blossom like the eyes overflowing with waters</l>
+        <l corresp="4">of prostrate women who are separated from [their] lovers,</l>
+        <l corresp="8">while what is wet comes into swinging, in the darkness split into two,</l>
+        <l corresp="7">the pretty sprouts wetted by water, as if soaked in oil,</l>
+        <l corresp="6">on the mimosa climbing bushes with cotton-headed flowers,</l>
+        <l corresp="9">while the fresh flowers of the field bean become dense, on the wide side,</l>
+        <l corresp="10">while unripe(?)  paddy standing upright in ears bends, pleasing to the eye,</l>
+        <l corresp="11">on the last day of the cool season, when drops hang on the millet,</l>
+        <l corresp="13">will the dutiful/dutiless man who does not know of our pain,</l>
+        <l corresp="12">delaying in the encampment of the king with hot anger</l>
+        <l corresp="14">will come [back] to remove this state?” Thinking thus,</l>
+        <l corresp="15">with the north wind that dashes unendingly</l>
+        <l corresp="16">I cannot last, friend, in my loneliness.</l>
+      </lg>
+        </div>
+    </body>
+  </text>
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#AN294.1-kilavi" type="apparatus"><listApp>
+<app loc="16,27">
+        <lem wit="#NL #C1 #C5 #C7 #C9 #G1 #G2 #RK">vaṟpuṟuttun</lem>
+        <rdg wit="#C2 #C3">vaṟpuṟukkun</rdg>
+        </app>
+</listApp></standOff>
+
+<standOff type="notes2" corresp="#AN294.1">
+    <note n="1">2d torn in <abbr corresp="#C7"/></note>
+</standOff>
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#AN294.1">
+<interp type="alignment" select="0">88MR147MG53MG4MG31MG15MG33MG29MG12MG3MG38MG2M,465MG</interp>
+<entry>
+<form>maṅkul</form>
+<def>cloud</def>
+<form type="sandhi">maṅkuṉ</form>
+</entry>
+<entry>
+<form>mā</form>
+<def>big/dark</def>
+</entry>
+<entry>
+<form>maḻai</form>
+<def>rain</def>
+</entry>
+<entry>
+<form>viṇ</form>
+<def>sky</def>
+</entry>
+<entry>
+<form><c type="geminated">ṇ</c>atirpu</form>
+<def>shaken</def>
+</entry>
+<entry>
+<form>muḻaṅki<c type="geminated">t</c></form>
+<def>thundered</def>
+</entry>
+<entry>
+<form>tuḷḷu<c type="geminated">p</c></form>
+<def>hop-</def>
+</entry>
+<entry>
+<form>peyal</form>
+<def>raining</def>
+</entry>
+<entry>
+<form>poḻinta</form>
+<def>flowed-</def>
+</entry>
+<entry>
+<form>piṉṟai<c type="geminated">p</c></form>
+<def>after</def>
+</entry>
+<entry>
+<form>pukai</form>
+<def>smoke</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>uṟai<c type="geminated">p</c></form>
+<def>stay-</def>
+</entry>
+<entry>
+<form>puḷḷi</form>
+<def>dot</def>
+</entry>
+<entry>
+<form>nuṇ</form>
+<def>fine</def>
+</entry>
+<entry>
+<form>tuvalai</form>
+<def>spray</def>
+<form type="sandhi">ṭuvalai</form>
+</entry>
+<entry>
+<form>pū</form>
+<def>flower</def>
+</entry>
+<entry>
+<form><c type="glide">v</c>akam</form>
+<def>inside</def>
+<form type="sandhi"><c type="glide">v</c>akan</form>
+</entry>
+<entry>
+<form>niṟaiya<c type="geminated">k</c></form>
+<def>become-full</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>kātalar<c type="geminated">p</c></form>
+<def>lover</def>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>pirinta</form>
+<def>separated-</def>
+</entry>
+<entry>
+<form>kaiyaṟu</form>
+<def>be-desolate-</def>
+</entry>
+<entry>
+<form>makaḷir</form>
+<def>women</def>
+</entry>
+<entry>
+<form>nīr</form>
+<def>water</def>
+</entry>
+<entry>
+<form>vār</form>
+<def>overflow-</def>
+</entry>
+<entry>
+<form>kaṇṇiṉ</form>
+<def>eye</def>
+<form type="sandhi">kaṇṇiṟ</form>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>karuviḷai</form>
+<def>Karuviḷai</def>
+</entry>
+<entry>
+<form>malara<c type="geminated">t</c></form>
+<def>blossom</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>tuy<c type="geminated">t</c></form>
+<def>cotton</def>
+</entry>
+<entry>
+<form>talai<c type="geminated">p</c></form>
+<def>head</def>
+</entry>
+<entry>
+<form>pūviṉ</form>
+<def>flower</def>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>putal</form>
+<def>bush</def>
+</entry>
+<entry>
+<form>ivar</form>
+<def>climb-</def>
+</entry>
+<entry>
+<form>īṅkai</form>
+<def>mimosa</def>
+</entry>
+<entry>
+<form>ney<c type="geminated">t</c></form>
+<def>oil</def>
+</entry>
+<entry>
+<form>tōyttaṉṉa</form>
+<def>soaked-like</def>
+</entry>
+<entry>
+<form>nīr</form>
+<def>water</def>
+</entry>
+<entry>
+<form>naṉai</form>
+<def>become-wet-</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>am</form>
+<def>pretty</def>
+<form type="sandhi"><c type="glide">y</c>an</form>
+</entry>
+<entry>
+<form>taḷir</form>
+<def>sprout</def>
+</entry>
+<entry>
+<form>iru</form>
+<def>two</def>
+</entry>
+<entry>
+<form>vakir</form>
+<def>split-</def>
+</entry>
+<entry>
+<form>iruḷiṉ</form>
+<def>darkness</def>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>īriya</form>
+<def>wet-they</def>
+<gramGrp>
+  <gram type="role">neuter plural</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>tuyal-vara</form>
+<def>swing-come</def>
+<form type="sandhi">tuyalvara</form>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>avarai<c type="geminated">p</c></form>
+<def>field-bean</def>
+</entry>
+<entry>
+<form>paim</form>
+<def>fresh</def>
+</entry>
+<entry>
+<form>pū<c type="geminated">p</c></form>
+<def>flower</def>
+</entry>
+<entry>
+<form>payila</form>
+<def>become-dense</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>akal</form>
+<def>widen-</def>
+</entry>
+<entry>
+<form>vayiṉ</form>
+<def>side</def>
+<form type="sandhi">vayiṟ</form>
+</entry>
+<entry>
+<form>katir</form>
+<def>ear</def>
+</entry>
+<entry>
+<form>vār</form>
+<def>be-upright-</def>
+</entry>
+<entry>
+<form>kāy</form>
+<def>become-hot-</def>
+</entry>
+<entry>
+<form>nel</form>
+<def>rice</def>
+<form type="sandhi">neṟ</form>
+</entry>
+<entry>
+<form>kaṭk<c type="elided">u</c></form>
+<def>eye</def>
+<form type="sandhi">kaṭk</form>
+<gramGrp>
+  <gram type="role">dative</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>iṉit<c type="elided">u</c></form>
+<def>pleasant-it</def>
+<form type="sandhi">iṉit</form>
+</entry>
+<entry>
+<form>iṟaiñca<c type="geminated">c</c></form>
+<def>bow</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>citar</form>
+<def>drop</def>
+</entry>
+<entry>
+<form>tiṉai<c type="geminated">t</c></form>
+<def>millet</def>
+</entry>
+<entry>
+<form>tūṅkum</form>
+<def>hanging-</def>
+</entry>
+<entry>
+<form>aṟcira<c type="uncertain">m</c></form>
+<def>cool-season</def>
+<form type="sandhi">aṟcira</form>
+</entry>
+<entry>
+<form>varai</form>
+<def>limit</def>
+</entry>
+<entry>
+<form>nāḷ</form>
+<def>day</def>
+<form type="sandhi">nāṭ</form>
+</entry>
+<entry>
+<form>kāy</form>
+<def>become-hot-</def>
+</entry>
+<entry>
+<form>ciṉa<c type="uncertain">m</c></form>
+<def>anger</def>
+<form type="sandhi">ciṉa</form>
+</entry>
+<entry>
+<form>vēntaṉ</form>
+<def>king</def>
+</entry>
+<entry>
+<form>pācaṟai</form>
+<def>encampment</def>
+</entry>
+<entry>
+<form>nīṭi</form>
+<def>prolonged</def>
+</entry>
+<entry>
+<form>nam</form>
+<def>our-</def>
+<form type="sandhi">nan</form>
+</entry>
+<entry>
+<form>nōy</form>
+<def>pain</def>
+</entry>
+<entry>
+<form>aṟiyā</form>
+<def>know-not</def>
+</entry>
+<superEntry type="ambiguous">
+<entry><entry>
+<form><c type="glide">v</c>aṟaṉ-iṉ</form>
+<def>virtue-</def>
+<form type="sandhi"><c type="glide">v</c>aṟaṉil</form>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry></entry>
+<entry><entry>
+<form>il</form>
+<def>not-</def>
+</entry></entry>
+</superEntry>
+<entry>
+<form>āḷar</form>
+<def>man</def>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>i<c type="geminated">n</c></form>
+<def>this-</def>
+</entry>
+<entry>
+<form>nilai</form>
+<def>state</def>
+</entry>
+<entry>
+<form>kaḷaiya</form>
+<def>remove</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>varukuvar-kol</form>
+<def>comes-he(h.)kol</def>
+<form type="simple">varukuvar</form>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">kol</m></gramGrp>
+</entry>
+<entry>
+<form><c type="geminated">l</c>eṉa</form>
+<def>say-</def>
+</entry>
+<entry>
+<form><c type="glide">v</c>āṉāt<c type="elided">u</c></form>
+<def>end-not</def>
+<form type="sandhi"><c type="glide">v</c>āṉāt</form>
+</entry>
+<entry>
+<form>eṟi-</form>
+<def>throw-</def>
+<form type="sandhi">eṟi</form>
+</entry>
+<entry>
+<form>tarum</form>
+<def>giving-</def>
+</entry>
+<entry>
+<form>vāṭaiyoṭu</form>
+<def>north-wind</def>
+<gramGrp type="affix"><m>oṭu</m><gramGrp><gram type="role">sociative</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>nōṉēṉ</form>
+<def>endure-not-I</def>
+</entry>
+<entry>
+<form>tōḻi</form>
+<def>friend</def>
+<form type="sandhi">ṟōḻi</form>
+</entry>
+<entry>
+<form><c type="glide">y</c>eṉ</form>
+<def>my-</def>
+</entry>
+<entry>
+<form>taṉimaiyiṉāṉ-ē</form>
+<def>loneliness(loc.)ē</def>
+<form type="simple">taṉimaiyiṉāṉ</form>
+<form type="sandhi">ṟaṉimaiyiṉāṉ</form>
+<gramGrp>
+  <gram type="role">locative</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+</standOff>
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#AN294.1" type="apparatus"><listApp>
+<app loc="23,31">
+        <lem wit="#NL #C1 #C2 #C5 #C6 #C9 #G1 #G2 #RK">muḻaṅkit</lem> <!-- FF -->
+        <rdg wit="#C3">muḷaṅkit</rdg>
+<rdg wit="#C7">mu<gap reason="lost" quantity="4" unit="character"/></rdg>
+        </app>
+<app loc="42,49">
+        <lem wit="#NL #C1 #C5 #C6 #C7 #C9 #G1 #G2 #RKv">poḻinta</lem>
+        <rdg wit="#NaccT #IV #RK #VP #ER">kaḻinta</rdg>
+<rdg wit="#C2 #C3 #C9v">kaḻitta</rdg>
+        </app>
+<app loc="56,67">
+        <lem wit="#NL #C1 #C5 #C6 #C9 #G1 #G2">pukaiyuṟaip</lem>
+        <rdg wit="#C2 #C3 #IV #RK #VP #ER">pukaiyuṟap</rdg>
+<rdg wit="#C5v #C9v #NaccT">pukaippuṟap</rdg>
+<rdg wit="#C7"><gap reason="lost" quantity="7" unit="character"/></rdg>
+        </app>
+<app loc="67,75">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C6 #C7v #C9 #G1 #G2 #RK">puḷḷinuṇ</lem> <!-- FF -->
+        <rdg wit="#C7">puḷḷituṇ</rdg>
+        </app>
+<app loc="75,82">
+        <lem wit="#NL #C1 #C5 #C6 #C7 #G1 #G2 #RK">ṭuvalai</lem> <!-- $ -->
+        <rdg wit="#C3">ṭuvalaip</rdg>
+<rdg wit="#C2"><gap reason="lost" quantity="4" unit="character"/></rdg>
+        </app>
+<app loc="82,88">
+        <lem wit="#C3 #C5 #C7 #C9 #G1 #G2 #RK">pūvaka</lem> <!-- # -->
+        <rdg wit="#NL #C1 #C6">pūvan</rdg>
+<rdg wit="#C2"><gap reason="lost" quantity="4" unit="character"/></rdg>
+        </app>
+<app loc="96,104">
+        <lem wit="#C1 #C5 #C7 #C9 #G1 #G2 #RK">kātalarp</lem>
+        <rdg wit="#NL #C6">kātalar</rdg>
+<rdg wit="#C2 #C3">kātalaṟ</rdg>
+        </app>
+<app loc="168,182">
+        <lem wit="#C2 #C3 #C5 #C7 #C9 #RK">putaliva rīṅkai</lem> <!-- # -->
+        <rdg wit="#NL #C1 #C6">puka<note xml:lang="en"><sic>om.</sic></note>tavi parīpakai</rdg>
+<rdg wit="#G1 #G2">putali parīpakai</rdg>
+        </app>
+<app loc="182,203">
+        <lem wit="#NL #C1 #C3 #C5 #C6 #C7 #C9 #G1 #G2 #RK">neyttōyt taṉṉa nīrnaṉai</lem> <!-- FF -->
+        <rdg wit="#C2">ney<gap reason="lost" quantity="7" unit="character"/>malava naṉai</rdg>
+        </app>
+<app loc="210,218">
+        <lem wit="#NL #C1 #C2 #C5 #C6 #C7 #C9 #G1 #G2 #RK">riruvaki</lem> <!-- FF -->
+        <rdg wit="#C3">kuvaki</rdg>
+        </app>
+<app loc="218,224">
+        <lem wit="#C1 #C2 #C3 #C5 #C9 #G1 #G2 #RK">riruḷi</lem> <!-- FF -->
+        <rdg wit="#NL #C6">riru</rdg>
+<rdg wit="#C7 #NaccT">rīruḷi</rdg>
+        </app>
+<app loc="224,230">
+        <lem wit="#C2 #C3 #C5 #C7 #C9 #G1 #G2 #RK">ṉīriya</lem> <!-- # -->
+        <rdg wit="#NL #C1 #C6">ṉīrila</rdg>
+        </app>
+<app loc="247,254">
+        <lem wit="#NL #C2 #C3 #C5 #C6 #C7 #C9 #G1 #G2 #RK">paimpūp</lem> <!-- FF -->
+        <rdg wit="#C1">paimaḻap</rdg>
+        </app>
+<app loc="254,270">
+        <lem wit="#NL #C1 #C5 #C9 #G1 #G2 #RKv">payila vakalvayiṟ</lem>
+        <rdg wit="#C2 #C3 #C5v #C7 #C9v #NaccT #IV #RK #VP #ER">payila vakalvayaṟ</rdg>
+<rdg wit="#C6">payila vakalvayi</rdg>
+<rdg wit="#NaccK">payilaka lavayaṟ</rdg>
+        </app>
+<app loc="270,278">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C7 #C9 #G1 #G2 #RK">katirvār</lem> <!-- FF -->
+        <rdg wit="#C6">katir</rdg>
+        </app>
+<app loc="278,284">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C6 #C7 #C9">kāyneṟ</lem> <!-- $ -->
+        <rdg wit="#RK">kāynel</rdg>
+<rdg wit="#G2">kā<space unit="character" quantity="1"/>neṟ</rdg>
+<rdg wit="#G1">kārneṟ</rdg>
+        </app>
+<app loc="284,291">
+        <lem wit="#NL #C1 #C5 #C6 #C7 #C9 #G1 #G2 #RK">kaṭkiṉi</lem> <!-- # -->
+        <rdg wit="#C2 #C3">kaṭkaṉi</rdg>
+        </app>
+<app loc="291,300">
+        <lem wit="#C2 #C3 #C5 #C7 #C9v #G1 #RK">tiṟaiñcac</lem> <!-- # -->
+        <rdg wit="#C9 #G2">taṟaiñcac</rdg>
+<rdg wit="#NL #C1 #C6">taṟaiñca</rdg>
+        </app>
+<app loc="300,311">
+        <lem wit="#NL #C1 #C6 #G1 #G2">citartiṉait</lem>
+        <rdg wit="#C5 #C9">citartiṉat</rdg>
+<rdg wit="#C2 #C3 #C5v #C9v #RK #VP #ER">citarciṉai</rdg>
+<rdg wit="#C7 #NaccT #IV">citarciṉait</rdg>
+        </app>
+<app loc="311,331">
+        <lem wit="#NL #C1 #C5 #C7 #C9 #RK">tūṅku maṟcira varaināṭ</lem> <!-- # -->
+        <rdg wit="#C2 #C3 #C6">tūṅku maṟcīra varaināṭ</rdg>
+<rdg wit="#G1 #G2">tūṅku maṟcīra varai<space unit="character" quantity="3"/></rdg>
+<rdg wit="#NaccT #IV">tūṅkumaṟ cīrvarai nāṭar</rdg>
+        </app>
+<app loc="331,338">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C6 #C7 #C9 #G1 #RK">kāyciṉa</lem> <!-- FF -->
+        <rdg wit="#G2"><space unit="character" quantity="3"/>ciṉa</rdg>
+        </app>
+<app loc="355,360">
+        <lem wit="#NL #C1 #C5 #C6 #C7 #G1 #G2 #RK">nannō</lem>
+        <rdg wit="#C2 #C3">naṉṉō</rdg>
+        </app>
+<app loc="360,366">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C7 #C9 #G1 #G2 #RK">yaṟiyā</lem> <!-- FF -->
+        <rdg wit="#C6">yaṟivā</rdg>
+        </app>
+<app loc="366,372">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C6 #C7 #C9 #G1 #G2 #RK">vaṟaṉi</lem>
+        <rdg wit="#C9v">nayaṉi</rdg>
+        </app>
+<app loc="376,384">
+        <lem wit="#NL #C1 #C5 #C6 #C7 #C9 #G1 #G2 #RK">rinnilai</lem>
+        <rdg wit="#C2 #C3">riṉṉila</rdg>
+        </app>
+<app loc="400,407">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C6 #C7 #C9 #G1 #G2 #NaccT">kolleṉa</lem>
+        <rdg wit="#RK">kollō</rdg>
+        </app>
+<app loc="411,420">
+        <lem wit="#C1 #C5 #C6 #C7 #C9 #G1 #G2 #RK">teṟitarum</lem> <!-- # -->
+        <rdg wit="#C2 #C3">teṟatarum</rdg>
+        </app>
+<app loc="434,441">
+        <lem wit="#NL #C1 #C2 #C3 #C5 #C7 #C9 #G1 #G2 #RK">ṟōḻiyeṉ</lem> <!-- FF -->
+        <rdg wit="#C6">ṟōḻiyiyeṉ</rdg>
+        </app>
+<app loc="448,454">
+        <lem wit="#NL #C1 #C5 #C6 #C9 #RKv #G1 #G2">yiṉāṉē</lem>
+        <rdg wit="#C2 #C3 #C5v #C7 #C9v #NaccT #RK #VP #ER">yāṉē</rdg>
+        </app>
+</listApp>
+<listWit>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="NL" source="mss/NL.xml">
+    <abbr>NL</abbr>
+    <expan>palm-leaf manuscript from the National Library in Kolkatta [3141/S.V.P. 91] complete, except 336.19d-343.15c [consulted to supplement the damaged C1]</expan>
+    <witness xml:id="NLv">
+      <abbr>NLv</abbr>
+      <expan>palm-leaf manuscript from the National Library in Kolkatta [3141/S.V.P. 91] complete, except 336.19d-343.15c [consulted to supplement the damaged C1], variant reading</expan>
+    </witness>
+    <witness xml:id="NLc">
+      <abbr>NLc</abbr>
+      <expan>palm-leaf manuscript from the National Library in Kolkatta [3141/S.V.P. 91] complete, except 336.19d-343.15c [consulted to supplement the damaged C1], correction with blue ink</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C1" source="mss/C1.xml">
+    <abbr>C<hi rend="subscript">1</hi></abbr>
+    <expan>palm-leaf manuscript from the UVSL [1075] covering 3(kiḷ.)-400.22b, except 46.12c-50 between pp. 165 and 166; 123.14-128.7a between pp. 197 and 198, 336.19d-343.15c</expan>
+    <witness xml:id="C1v">
+      <abbr>C<hi rend="subscript">1</hi>v</abbr>
+      <expan>palm-leaf manuscript from the UVSL [1075] covering 3(kiḷ.)-400.22b, except 46.12c-50 between pp. 165 and 166; 123.14-128.7a between pp. 197 and 198, 336.19d-343.15c, variant reading</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C2" source="mss/C2.xml">
+    <abbr>C<hi rend="subscript">2</hi></abbr>
+    <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63]</expan>
+    <witness xml:id="C2v">
+      <abbr>C<hi rend="subscript">2</hi>v</abbr>
+      <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63], variant reading</expan>
+    </witness>
+    <witness xml:id="C2c">
+      <abbr>C<hi rend="subscript">2</hi>c</abbr>
+      <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63], correction</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C5" source="">
+   <abbr>C<hi rend="subscript">5</hi></abbr>
+   <expan>paper manuscript from the UVSL [7/69, 8/70, 9/72] complete in 3 vol.; dated to 1903/04 [matrix for the Vulgata strand]</expan>
+   <witness xml:id="C5v">
+     <abbr>C<hi rend="subscript">5</hi>v</abbr>
+     <expan>paper manuscript from the UVSL [7/69, 8/70, 9/72] complete in 3 vol.; dated to 1903/04 [matrix for the Vulgata strand], variant reading</expan>
+   </witness>
+   <witness xml:id="C5v2">
+     <abbr>C<hi rend="subscript">5</hi>v2</abbr>
+     <expan>paper manuscript from the UVSL [7/69, 8/70, 9/72] complete in 3 vol.; dated to 1903/04 [matrix for the Vulgata strand], variant reading</expan>
+   </witness>
+   <witness xml:id="C5c">
+     <abbr>C<hi rend="subscript">5</hi>c</abbr>
+     <expan>paper manuscript from the UVSL [7/69, 8/70, 9/72] complete in 3 vol.; dated to 1903/04 [matrix for the Vulgata strand], correction</expan>
+   </witness>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C6" source="mss/C6.xml">
+    <abbr>C<hi rend="subscript">6</hi></abbr>
+    <expan>paper manuscript from the UVSL [4/66] covering KV-400, except 336.19d-343.15c [consulted where C1 is damaged and NL illegible]</expan>
+    <witness xml:id="C6v">
+      <abbr>C<hi rend="subscript">6</hi>v</abbr>
+      <expan>paper manuscript from the UVSL [4/66] covering KV-400, except 336.19d-343.15c [consulted where C1 is damaged and NL illegible], variant reading</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C9" source="mss/C9.xml">
+    <abbr>C<hi rend="subscript">9</hi></abbr>
+    <expan>paper manuscript from the UVSL [11/73] KV-399 (complete except for 7, 317, 322) [pencil corr./add. = C9c/v; based on strand 2 up to 17, then on strand 1]</expan>
+    <witness xml:id="C9v">
+      <abbr>C<hi rend="subscript">9</hi>v</abbr>
+      <expan>paper manuscript from the UVSL [11/73] KV-399 (complete except for 7, 317, 322) [pencil corr./add. = C9c/v; based on strand 2 up to 17, then on strand 1], variant reading</expan>
+    </witness>
+    <witness xml:id="C9v2">
+      <abbr>C<hi rend="subscript">9</hi>v2</abbr>
+      <expan>paper manuscript from the UVSL [11/73] KV-399 (complete except for 7, 317, 322) [pencil corr./add. = C9c/v; based on strand 2 up to 17, then on strand 1], variant reading</expan>
+    </witness>
+    <witness xml:id="C9v3">
+      <abbr>C<hi rend="subscript">9</hi>v3</abbr>
+      <expan>paper manuscript from the UVSL [11/73] KV-399 (complete except for 7, 317, 322) [pencil corr./add. = C9c/v; based on strand 2 up to 17, then on strand 1], variant reading</expan>
+    </witness>
+    <witness xml:id="C9c">
+      <abbr>C<hi rend="subscript">9</hi>c</abbr>
+      <expan>paper manuscript from the UVSL [11/73] KV-399 (complete except for 7, 317, 322) [pencil corr./add. = C9c/v; based on strand 2 up to 17, then on strand 1], correction</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="G1" source="mss/G1.xml">
+   <abbr>G<hi rend="subscript">1</hi></abbr>
+   <expan>paper manuscript from the GOML [R 5734/TR.1050] complete, except 336.19d- 343.15c</expan>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="G2" source="mss/G2.xml">
+   <abbr>G<hi rend="subscript">2</hi></abbr>
+   <expan>paper manuscript from the GOML [R 5735/TR.1051] up to standard 325</expan>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="RK" source="">
+   <abbr>RK</abbr>
+   <expan><term xml:lang="ta">Rājakopālāryaṉ/Irākavaiyaṅkar</term>edition (1933?) [= rep. of the editio princeps 1920?]</expan>
+  <listWit>
+   <witness xml:id="RKv" select="#v">
+     <abbr>RKv</abbr>
+     <expan><term xml:lang="ta">Rājakopālāryaṉ/Irākavaiyaṅkar</term> edition (1933?) [= rep. of the editio princeps 1920?], variant reading</expan>
+   </witness>
+   <witness xml:id="RKv2" select="#v2">
+     <abbr>RKv2</abbr>
+     <expan><term xml:lang="ta">Rājakopālāryaṉ/Irākavaiyaṅkar</term> edition (1933?) [= rep. of the editio princeps 1920?], variant reading</expan>
+   </witness>
+   <witness xml:id="RKv3" select="#v3">
+     <abbr>RKv3</abbr>
+     <expan><term xml:lang="ta">Rājakopālāryaṉ/Irākavaiyaṅkar</term> edition (1933?) [= rep. of the editio princeps 1920?], variant reading</expan>
+   </witness>
+  </listWit>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C3" source="mss/C3.xml">
+    <abbr>C<hi rend="subscript">3</hi></abbr>
+    <expan>palm-leaf manuscript from the UVSL [107] KV-351.7; 158.10ff.-172 + 203.6-205.20d missing; page number 47/48 omitted; dated to 1727 [matrix for the Vaiṣṇava strand]</expan>
+    <witness xml:id="C3v">
+      <abbr>C<hi rend="subscript">3</hi>v</abbr>
+      <expan>palm-leaf manuscript from the UVSL [107] KV-351.7; 158.10ff.-172 + 203.6-205.20d missing; page number 47/48 omitted; dated to 1727 [matrix for the Vaiṣṇava strand], variant reading</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C7" source="">
+    <abbr>C<hi rend="subscript">7</hi></abbr>
+    <expan>paper manuscript from the UVSL [5/67 ] KV-120, 301-400, [10/71] 121-300 (except 147, 149, 152, 230, 300) [pencil corrections/additions = C7c/v]</expan>
+    <witness xml:id="C7v">
+      <abbr>C<hi rend="subscript">7</hi>v</abbr>
+      <expan>paper manuscript from the UVSL [5/67 ] KV-120, 301-400, [10/71] 121-300 (except 147, 149, 152, 230, 300) [pencil corrections/additions = C7c/v], variant reading</expan>
+    </witness>
+    <witness xml:id="C7v2">
+      <abbr>C<hi rend="subscript">7</hi>v2</abbr>
+      <expan>paper manuscript from the UVSL [5/67 ] KV-120, 301-400, [10/71] 121-300 (except 147, 149, 152, 230, 300) [pencil corrections/additions = C7c/v], variant reading</expan>
+    </witness>
+    <witness xml:id="C7c">
+      <abbr>C<hi rend="subscript">7</hi>c</abbr>
+      <expan>paper manuscript from the UVSL [5/67 ] KV-120, 301-400, [10/71] 121-300 (except 147, 149, 152, 230, 300) [pencil corrections/additions = C7c/v], correction</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="NaccT" source="">
+   <abbr>Nacc<hi rend="subscript">T</hi></abbr>
+   <expan><term xml:lang="ta">Nacciṉārkkiṉiyar</term> commenting on <term xml:lang="ta">Tolkāppiyam Poruḷatikāram</term>, <term xml:lang="ta">Tāmōtarampiḷḷai</term> edition</expan>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="IV" source="">
+   <abbr>IV</abbr>
+   <expan><term xml:lang="ta">Ilakkaṇa Viḷakkam</term> on <term xml:lang="ta">Tolkāppiyam Poruḷatikāram</term></expan>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="VP" source="">
+   <abbr>VP</abbr>
+   <expan><term xml:lang="ta">Vaiyāpurip Piḷḷai</term> edition (1940) reported when deviating</expan>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="ER" source="">
+   <abbr>ER</abbr>
+   <expan><term xml:lang="ta">Rājam</term> edition (1957) reported when deviating</expan>
+   <witness xml:id="ERv">
+     <abbr>ERv</abbr>
+     <expan><term xml:lang="ta">Rājam</term> edition (1957) reported when deviating, variant reading</expan>
+   </witness>
+   <witness xml:id="ERc">
+     <abbr>ERc</abbr>
+     <expan><term xml:lang="ta">Rājam</term> edition (1957) reported when deviating, correction</expan>
+   </witness>
+ </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="NaccK" source="">
+   <abbr>Nacc<hi rend="subscript">K</hi></abbr>
+   <expan><term xml:lang="ta">Nacciṉārkkiṉiyar</term> commenting on <term xml:lang="ta">Tolkāppiyam Poruḷatikāram</term>, <term xml:lang="ta">Kaḻakam</term> edition</expan>
+   <witness xml:id="NaccKv">
+      <abbr>Nacc<hi rend="subscript">K</hi>v</abbr>
+      <expan><term xml:lang="ta">Nacciṉārkkiṉiyar</term> commenting on <term xml:lang="ta">Tolkāppiyam Poruḷatikāram</term>, <term xml:lang="ta">Kaḻakam</term> edition, variant reading</expan>
+    </witness>
+    <witness xml:id="NaccKv2" source="">
+       <abbr>Nacc<hi rend="subscript">K</hi>v2</abbr>
+       <expan><term xml:lang="ta">Nacciṉārkkiṉiyar</term> commenting on <term xml:lang="ta">Tolkāppiyam Poruḷatikāram</term>, <term xml:lang="ta">Kaḻakam</term> edition, variant reading</expan>
+    </witness>
+  </witness>
+</listWit></standOff>
+</TEI>
