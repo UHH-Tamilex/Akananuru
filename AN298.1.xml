@@ -801,8 +801,9 @@
 <rdg wit="#C5">valleṉa <space unit="character" quantity="3"/>k kaṅku</rdg>
         </app>
 <app loc="613,619">
-        <lem wit="#C1 #C7 #C9 #RK #VP #ER">yākiya</lem>
-        <rdg wit="#C5">yāki</rdg>
+        <lem wit="#C2 #C3 #C7 #RK #VP #ER">yākiya</lem>
+        <rdg wit="#NL #C1 #C9">yākiya miṉitā kiṉṟē tūvaṟ kaḷḷiṟu</rdg>
+<rdg wit="#C5">yāki yamiṉi tākiṉṟē tūvaṟa kaḷiṟu</rdg>
         </app>
 <app loc="631,640">
         <lem wit="#NL #C1 #C2 #C3 #C5 #C7 #C9v #RK">yivaḷuvan</lem> <!-- FF -->
