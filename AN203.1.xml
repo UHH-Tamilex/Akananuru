@@ -88,7 +88,6 @@
 </listApp>
 </standOff>
 
- <!-- notes2 standoff --><!-- do not write two witness into one abbr tag --> 
 <standOff type="notes2" corresp="#AN203.1">
     <note n="1">Kiḷavi and author missing in <abbr corresp="#C1"/></note>
     <note n="2">4d-6b <abbr corresp="#C2"/>: paṉṉā | ḷena<gap reason="lost" unit="charcter" quantity="1"/>maṉakkuvantu......raippaṟiyē ṉāḷivaḷāvaḷeṉan</note>
