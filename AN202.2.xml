@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
+<?xml-model href="tei_all.dtd" type="application/xml-dtd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>
+            <title xml:lang="ta">Akanāṉūṟu</title> <num>202.2</num>. <persName xml:lang="ta">āvūrkiḻār makaṉār</persName>
+        </title>
+      </titleStmt>
+      <publicationStmt><p/></publicationStmt>
+      <sourceDesc>
+        <msDesc xml:lang="en">
+          <msIdentifier>
+          </msIdentifier>
+           <msContents>
+            <summary><p></p>
+            </summary>
+          </msContents>
+        </msDesc>
+        <!--listWit n="1"></listWit>
+        <listWit n="2"></listWit-->
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc><change/></revisionDesc>
+
+  </teiHeader>
+  <text xml:lang="ta" type="edition">
+    <body>
+
+        <div xml:id="AN202.2-kilavi">
+          <p type="edition">iravukkuṟikkaṇ vantu peyarun talaimakaṟkut tōḻi colli varaivu kaṭāyatu.</p>
+          <p type="translation" xml:lang="en">How the confidante urged for marriage, speaking to HIM who returned after having come to the night tryst.</p>
+        </div>
+        <div rend="parallel">
+      <lg xml:id="AN202.2">
+        <l>vayaṅkuveḷ ḷaruviya kuṉṟattuk kavāaṟ</l>
+        <l>kayantalai maṭappiṭi yiṉṉē rārppap</l>
+        <l>pulippakai veṉṟa puṇkūr yāṉai</l>
+        <l>kallakac cilampiṟ kaiyeṭut tuyirppa</l>
+        <l>nalliṇar vēṅkai naṟuvī kollaṉ</l>
+        <l>kurukūtu mitiyulaip pitirviṟ poṅkic</l>
+        <l>ciṟupaṉ miṉmiṉi pōlap palavuṭaṉ</l>
+        <l>maṇiniṟa virumputaṟ ṟā<supplied>vu</supplied> nāṭa</l>
+        <l>yāmē yaṉṟiyu muḷarkol pāṉā</l>
+        <l>ḷutti yaraviṉ paittalai tumiya</l>
+        <l>vuravuru muraṟu muṭkuvaru naṉantalait</l>
+        <l>tavirvi luḷḷamō ṭeḵkutuṇai yākak</l>
+        <l>kaṉaiyiruḷ paranta kal<supplied>la</supplied>kac ciṟuneṟit</l>
+        <l>tērātu varūu numvayi</l>
+        <l>ṉāraña rarumpaṭar nīntu vōrē.</l>
+      </lg>
+      <lg type="translation" xml:lang="en">
+        <l>O man from a land where on dark bushes of sapphire colour,</l>
+        <l>flying like the sparks from the furnace,</l>
+        <l>as the smith treads, so that the bellows’ hole blows,</l>
+        <l>the fragrant blossom of the kino tree, many together,</l>
+        <l corresp="5-8">like many little fireflies, spread in fine clusters,</l> <!-- lines 5-8: supplied from AN202.1 -->
+        <l>when on the mountain side in the rocks the elephant covered in wounds</l>
+        <l corresp="3f">who had vanquished the tiger’s enmity, raises [its] trunk [and] sighs</l>
+        <l corresp="2">as [its] youthful elephant cow with a soft head trumpets pleasing assent,</l>
+        <l corresp="1">on the slope of the hill with glittering white waterfalls,</l>
+        <l corresp="9">if not for us, will they exist, at midnight,</l> <!-- lines 9-15: supplied from AN202.1 -->
+        <l corresp="15">– they who cross rare grief, difficult affliction</l>
+        <l corresp="14">on account of you who comes without searching</l>
+        <l corresp="13">the little paths within the rocks that spread in dense darkness,</l>
+        <l corresp="12">with [your] blade for a companion, with unrestrained mind,</l>
+        <l corresp="11">in the dreadful vast area, where strong thunder roars</l>
+        <l corresp="10">so as to cut off the hooded heads of spotted snakes?</l>
+      </lg>
+        </div>
+    </body>
+  </text>
+
+<!-- <standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#ANNUMBER.1-kilavi" type="apparatus">
+</standOff> --> <!-- copy KILAVI apparatus standoff here -->
+
+<!-- NOTES2 standoff --><!-- do not write two witness into one abbr tag --> 
+<!-- <standOff type="notes2" corresp="#ANNUMBER.1">
+    <note n="XX">TEXT <abbr corresp="#WITNESS"/>: TEXT</note>
+</standOff> -->
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#AN202.2">
+<interp type="alignment" select="0">115MG38MG63MG14MR7MG6MG7MG6M2G33MG14MG21MG9MG59MR3MG7MG21MG2M,441MG</interp>
+<entry>
+<form>vayaṅku</form>
+<def>glow-</def>
+</entry>
+<entry>
+<form>veḷ</form>
+<def>white</def>
+</entry>
+<entry>
+<form><c type="geminated">ḷ</c>aruviya</form>
+<def>waterfalla</def>
+</entry>
+<entry>
+<form>kuṉṟattu<c type="geminated">k</c></form>
+<def>hill-</def>
+</entry>
+<entry>
+<form>kavāaṉ</form>
+<def>slope</def>
+<form type="sandhi">kavāaṟ</form>
+</entry>
+<entry>
+<form>kayam</form>
+<def>softness</def>
+<form type="sandhi">kayan</form>
+</entry>
+<entry>
+<form>talai</form>
+<def>head</def>
+</entry>
+<entry>
+<form>maṭa<c type="geminated">p</c></form>
+<def>inexperience</def>
+</entry>
+<entry>
+<form>piṭi</form>
+<def>she-elephant</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>iṉ</form>
+<def>pleasing</def>
+</entry>
+<entry>
+<form>nēr</form>
+<def>assent</def>
+<form type="sandhi">ṉēr</form>
+</entry>
+<entry>
+<form>ārppa<c type="geminated">p</c></form>
+<def>roar</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>puli<c type="geminated">p</c></form>
+<def>tiger</def>
+</entry>
+<entry>
+<form>pakai</form>
+<def>enmity</def>
+</entry>
+<entry>
+<form>veṉṟa</form>
+<def>been-victorious-</def>
+</entry>
+<entry>
+<form>puṇ</form>
+<def>wound</def>
+</entry>
+<entry>
+<form>kūr</form>
+<def>abound-</def>
+</entry>
+<entry>
+<form>yāṉai</form>
+<def>elephant</def>
+</entry>
+<entry>
+<form>kal</form>
+<def>stone</def>
+</entry>
+<entry>
+<form><c type="geminated">l</c>aka<c type="geminated">c</c></form>
+<def>inside</def>
+</entry>
+<entry>
+<form>cilampiṉ</form>
+<def>mountain-side</def>
+<form type="sandhi">cilampiṟ</form>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>kai</form>
+<def>hand</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>eṭutt<c type="elided">u</c></form>
+<def>raised</def>
+<form type="sandhi"><c type="glide">y</c>eṭutt</form>
+</entry>
+<entry>
+<form>uyirppa</form>
+<def>sigh</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>nal</form>
+<def>good</def>
+</entry>
+<entry>
+<form><c type="geminated">l</c>iṇar</form>
+<def>cluster</def>
+</entry>
+<entry>
+<form>vēṅkai</form>
+<def>kino-tree</def>
+</entry>
+<entry>
+<form>naṟu</form>
+<def>fragrant</def>
+</entry>
+<entry>
+<form>vī</form>
+<def>blossom</def>
+</entry>
+<entry>
+<form>kollaṉ</form>
+<def>smith</def>
+</entry>
+<entry>
+<form>kuruk<c type="elided">u</c></form>
+<def>bellow-hole</def>
+<form type="sandhi">kuruk</form>
+</entry>
+<entry>
+<form>ūtu</form>
+<def>blow</def>
+</entry>
+<entry>
+<form>miti</form>
+<def>trample-</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>ulai<c type="geminated">p</c></form>
+<def>furnace</def>
+</entry>
+<entry>
+<form>pitirviṉ</form>
+<def>spark</def>
+<form type="sandhi">pitirviṟ</form>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>poṅki<c type="geminated">c</c></form>
+<def>foamed</def>
+</entry>
+<entry>
+<form>ciṟu</form>
+<def>small</def>
+</entry>
+<entry>
+<form>pal</form>
+<def>many</def>
+<form type="sandhi">paṉ</form>
+</entry>
+<entry>
+<form>miṉmiṉi</form>
+<def>firefly</def>
+</entry>
+<entry>
+<form>pōla<c type="geminated">p</c></form>
+<def>be-similar</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>pala</form>
+<def>many</def>
+<gramGrp>
+  <gram type="role">neuter plural</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>uṭaṉ</form>
+<def>together</def>
+</entry>
+<entry>
+<form>maṇi</form>
+<def>sapphire</def>
+</entry>
+<entry>
+<form>niṟa<c type="uncertain">m</c></form>
+<def>colour</def>
+<form type="sandhi">niṟa</form>
+</entry>
+<entry>
+<form><c type="glide">v</c>irum</form>
+<def>dark</def>
+</entry>
+<entry>
+<form>putal</form>
+<def>bush</def>
+<form type="sandhi">putaṟ</form>
+</entry>
+<entry>
+<form>tāvum</form>
+<def>spreading-</def>
+<form type="sandhi">ṟāvun</form>
+</entry>
+<entry>
+<form>nāṭa</form>
+<def>land-he</def>
+<gramGrp>
+  <gram type="role">vocative</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>yām-ē</form>
+<def>weē</def>
+<form type="simple">yām</form>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+<entry>
+<form><c type="glide">y</c>aṉṟi-<c type="glide">y</c>um</form>
+<def>besidesum</def>
+<form type="simple">aṉṟi</form>
+<form type="sandhi"><c type="glide">y</c>aṉṟi</form>
+<gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
+</entry>
+<entry>
+<form>uḷar-kol</form>
+<def>they-are(h.)kol</def>
+<form type="simple">uḷar</form>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">kol</m></gramGrp>
+</entry>
+<entry>
+<form>pāl-nāḷ</form>
+<def>part-day</def>
+<form type="sandhi">pāṉāḷ</form>
+</entry>
+<entry>
+<form>utti</form>
+<def>hood-spot</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>araviṉ</form>
+<def>snake</def>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>pai<c type="geminated">t</c></form>
+<def>hood</def>
+</entry>
+<entry>
+<form>talai</form>
+<def>head</def>
+</entry>
+<entry>
+<form>tumiya</form>
+<def>cut-off</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>urav<c type="elided">u</c></form>
+<def>strength</def>
+<form type="sandhi"><c type="glide">v</c>urav</form>
+</entry>
+<entry>
+<form>urum</form>
+<def>thunder</def>
+</entry>
+<entry>
+<form>uraṟum</form>
+<def>roaring-</def>
+</entry>
+<entry>
+<form>uṭku-</form>
+<def>dread-</def>
+<form type="sandhi">uṭku</form>
+</entry>
+<entry>
+<form>varu</form>
+<def>come-</def>
+</entry>
+<entry>
+<form>naṉam</form>
+<def>wide</def>
+<form type="sandhi">naṉan</form>
+</entry>
+<entry>
+<form>talai<c type="geminated">t</c></form>
+<def>area</def>
+</entry>
+<entry>
+<form>tavirv<c type="elided">u</c></form>
+<def>restraint</def>
+<form type="sandhi">tavirv</form>
+</entry>
+<entry>
+<form>il</form>
+<def>not-</def>
+</entry>
+<entry>
+<form>uḷḷamōṭ<c type="elided">u</c></form>
+<def>inside</def>
+<form type="sandhi">uḷḷamōṭ</form>
+<gramGrp type="affix"><m>oṭu</m><gramGrp><gram type="role">sociative</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>eḵku</form>
+<def>lance</def>
+</entry>
+<entry>
+<form>tuṇai</form>
+<def>companion</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>āka<c type="geminated">k</c></form>
+<def>become</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>kaṉai</form>
+<def>be-dense-</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>iruḷ</form>
+<def>darkness</def>
+</entry>
+<entry>
+<form>paranta</form>
+<def>spread-</def>
+</entry>
+<entry>
+<form>kal</form>
+<def>stone</def>
+</entry>
+<entry>
+<form><c type="geminated">l</c>aka<c type="geminated">c</c></form>
+<def>inside</def>
+</entry>
+<entry>
+<form>ciṟu</form>
+<def>small</def>
+</entry>
+<entry>
+<form>neṟi<c type="geminated">t</c></form>
+<def>path</def>
+</entry>
+<entry>
+<form>tērātu</form>
+<def>search-not</def>
+</entry>
+<entry>
+<form>varūum</form>
+<def>coming-</def>
+<form type="sandhi">varūun</form>
+</entry>
+<entry>
+<form>num-vayiṉ</form>
+<def>you-side</def>
+<form type="sandhi">numvayiṉ</form>
+</entry>
+<entry>
+<form>ār<c type="elided">u</c></form>
+<def>difficult</def>
+<form type="sandhi">ār</form>
+</entry>
+<entry>
+<form>añar</form>
+<def>grief</def>
+</entry>
+<entry>
+<form>arum</form>
+<def>difficult</def>
+</entry>
+<entry>
+<form>paṭar</form>
+<def>affliction</def>
+</entry>
+<entry>
+<form>nīntuvōr-ē</form>
+<def>swim-they</def>
+<form type="simple">nīntuvōr</form>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+</standOff>
+
+<!-- <standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#ANNUMBER.1" type="apparatus">
+</standOff> -->  <!-- copy APPARATUS standoff here -->
+</TEI>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
+<?xml-model href="tei_all.dtd" type="application/xml-dtd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>
+            <title xml:lang="ta">Akanāṉūṟu</title> <num>205.2</num>. <persName xml:lang="ta">paraṇar</persName>
+        </title>
+      </titleStmt>
+      <publicationStmt><p/></publicationStmt>
+      <sourceDesc>
+        <msDesc xml:lang="en">
+          <msIdentifier>
+          </msIdentifier>
+           <msContents>
+            <summary><p></p>
+            </summary>
+          </msContents>
+        </msDesc>
+        <!--listWit n="1"></listWit>
+        <listWit n="2"></listWit-->
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc><change/></revisionDesc>
+
+  </teiHeader>
+  <text xml:lang="ta" type="edition">
+    <body>
+
+        <div xml:id="AN205.2-kilavi">
+          <p type="edition">piriviṭai vēṟupaṭṭa talaimakaḷ vaṟpuṟakkun tōḻikkuc colliyatu.</p>
+          <p type="translation" xml:lang="en">TEXT</p>
+        </div>
+        <div rend="parallel">
+      <lg xml:id="AN205.2">
+        <l corresp="20d"><anchor n="1"/>rutira</l>
+        <l corresp="21">mēkkeḻu peruñciṉai yēṟik kaṇakkalai</l>
+        <l corresp="22">kūppiṭūu vukaḷuṅ kuṉṟakac ciṟuneṟik</l>
+        <l corresp="23">kaṟpiṟaṅ kāriṭai vilaṅkiya </l>
+        <l corresp="24">coṟpeyar tēetta cura<supplied>ṉi</supplied>ṟan tōrē.</l>
+      </lg>
+      <lg type="translation" xml:lang="en">
+        <l></l>
+      </lg>
+        </div>
+    </body>
+  </text>
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0">
+<listWit>
+<witness xml:id="C1" source="mss/C1.xml">
+    <abbr>C<hi rend="subscript">1</hi></abbr>
+    <expan>palm-leaf manuscript from the UVSL [1075] covering 3(kiḷ.)-400.22b, except 46.12c-50 between pp. 165 and 166; 123.14-128.7a between pp. 197 and 198, 336.19d-343.15c</expan>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C3" source="mss/C3.xml">
+    <abbr>C<hi rend="subscript">3</hi></abbr>
+    <expan>palm-leaf manuscript from the UVSL [107] KV-351.7; 158.10ff.-172 + 203.6-205.20d missing; page number 47/48 omitted; dated to 1727 [matrix for the Vaiṣṇava strand]</expan>
+    <witness xml:id="C3v">
+      <abbr>C<hi rend="subscript">3</hi>v</abbr>
+      <expan>palm-leaf manuscript from the UVSL [107] KV-351.7; 158.10ff.-172 + 203.6-205.20d missing; page number 47/48 omitted; dated to 1727 [matrix for the Vaiṣṇava strand], variant reading</expan>
+    </witness>
+  </witness>
+<witness xmlns="http://www.tei-c.org/ns/1.0" xml:id="C2" source="mss/C2.xml">
+    <abbr>C<hi rend="subscript">2</hi></abbr>
+    <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63]</expan>
+    <witness xml:id="C2v">
+      <abbr>C<hi rend="subscript">2</hi>v</abbr>
+      <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63], variant reading</expan>
+    </witness>
+    <witness xml:id="C2c">
+      <abbr>C<hi rend="subscript">2</hi>c</abbr>
+      <expan>palm-leaf manuscript from UVSL [28] KV-351.7; 158.7ff.-172 + 203.6-205.20d missing [misnumbered pages: 64/63], correction</expan>
+    </witness>
+  </witness>
+</listWit></standOff>
+
+<standOff type="notes2" corresp="#AN205.2">
+    <note n="1"><abbr corresp="#C2"/>+<abbr corresp="#C3"/> (= p. 185 and  89) only lines 20d-24.</note>
+</standOff>
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#AN205.2">
+<interp type="alignment" select="0">10MG47MG22MG41MG2M,125MG</interp>
+<entry>
+<form>r</form>
+<def>?</def>
+</entry>
+<entry>
+<form>utira</form>
+<def>shed</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>mēkk<c type="elided">u</c></form>
+<def>height</def>
+<form type="sandhi">mēkk</form>
+</entry>
+<entry>
+<form>eḻu</form>
+<def>rise-</def>
+</entry>
+<entry>
+<form>perum</form>
+<def>big</def>
+<form type="sandhi">peruñ</form>
+</entry>
+<entry>
+<form>ciṉai</form>
+<def>branch</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>ēṟi<c type="geminated">k</c></form>
+<def>climbed</def>
+</entry>
+<entry>
+<form>kaṇa<c type="geminated">k</c></form>
+<def>group</def>
+</entry>
+<entry>
+<form>kalai</form>
+<def>male-monkey</def>
+</entry>
+<entry>
+<form>kūppiṭūu</form>
+<def>called</def>
+</entry>
+<entry>
+<form><c type="glide">v</c>ukaḷum</form>
+<def>jumping-</def>
+<form type="sandhi"><c type="glide">v</c>ukaḷuṅ</form>
+</entry>
+<entry>
+<form>kuṉṟ<c type="elided">u</c></form>
+<def>hill</def>
+<form type="sandhi">kuṉṟ</form>
+</entry>
+<entry>
+<form>aka<c type="geminated">c</c></form>
+<def>inside</def>
+</entry>
+<entry>
+<form>ciṟu</form>
+<def>little</def>
+</entry>
+<entry>
+<form>neṟi<c type="geminated">k</c></form>
+<def>path</def>
+</entry>
+<entry>
+<form>kal</form>
+<def>stone</def>
+<form type="sandhi">kaṟ</form>
+</entry>
+<entry>
+<form>piṟaṅk<c type="elided">u</c></form>
+<def>glisten-</def>
+<form type="sandhi">piṟaṅk</form>
+</entry>
+<entry>
+<form>ār</form>
+<def>difficult</def>
+</entry>
+<entry>
+<form>iṭai</form>
+<def>way</def>
+</entry>
+<entry>
+<form>vilaṅkiya</form>
+<def>laid-athwart-</def>
+</entry>
+<entry>
+<form>col</form>
+<def>word</def>
+<form type="sandhi">coṟ</form>
+</entry>
+<entry>
+<form>peyar</form>
+<def>move-</def>
+</entry>
+<entry>
+<form>tēetta</form>
+<def>landa</def>
+</entry>
+<entry>
+<form>curaṉ</form>
+<def>desert</def>
+</entry>
+<entry>
+<form>iṟantōr-ē</form>
+<def>traversed-he(h.)ē</def>
+<form type="simple">iṟantōr</form>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+</standOff>
+
+<!-- <standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#ANNUMBER.1" type="apparatus">
+</standOff> -->  <!-- copy APPARATUS standoff here -->
+</TEI>

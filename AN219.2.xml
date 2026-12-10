@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="edition.xsl" ?>
+<?xml-model href="tei_all.dtd" type="application/xml-dtd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <script xmlns="http://www.w3.org/1999/xhtml" src="./lib/js/xslt-polyfill.min.js"></script>
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>
+            <title xml:lang="ta">Akanāṉūṟu</title> <num>219.2</num>. <persName xml:lang="ta">kayamaṉār</persName>
+        </title>
+      </titleStmt>
+      <publicationStmt><p/></publicationStmt>
+      <sourceDesc>
+        <msDesc xml:lang="en">
+          <msIdentifier>
+          </msIdentifier>
+           <msContents>
+            <summary><p></p>
+            </summary>
+          </msContents>
+        </msDesc>
+        <!--listWit n="1"></listWit>
+        <listWit n="2"></listWit-->
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc><change/></revisionDesc>
+
+  </teiHeader>
+  <text xml:lang="ta" type="edition">
+    <body>
+
+        <div xml:id="AN219.2-kilavi">
+          <p type="edition">makaṭpōkkiya tāy colliyatu.</p>
+          <p type="translation" xml:lang="en">What the mother said who had let [her] daughter go.</p>
+        </div>
+        <div rend="parallel">
+      <lg xml:id="AN219.2">
+        <l>cīrkeḻu viyaṉakarc cilampunaka viyali</l>
+        <l>yōrai yāyamoṭu pantuciṟi teṟiyiṉum</l>
+        <l>vārā yōveṉ ṟēttip pērilaip</l>
+        <l>pakaṉṟai vāṉmalarp paṉiniṟain tatupōṟ</l>
+        <l>pālpey veḷḷañ cālkai paṟṟi</l>
+        <l>yeṉpā ṭuṇṭaṉai yāyi ṉorukā</l>
+        <l>luntai pāṭu muṇṇeṉ ṟūṭṭip</l>
+        <l>piṟantataṟ koṇṭuñ ciṟantavai ceytiyā</l>
+        <l>ṉalampuṉain teṭuttaveṉ polantoṭik kuṟumaka</l>
+        <l>ḷaṟaṉi lāḷaṉō ṭiṟan<supplied>ta</supplied>ṉa ḷiṉiyeṉa</l>
+        <l>maṟaintamain tirā<supplied>a</supplied> neñca nōvēṉ</l>
+        <l>poṉvārn taṉṉa vaivā leyiṟṟu</l>
+        <l>cennāy verīiya pukaruḻai yoruttal </l>
+        <l>poriyarai viḷaviṉ puṉpuṟa viḷaipuḻa</l>
+        <l>laḻaleṟi kōṭai tūkkaliṟ kōvalar</l>
+        <l>kuḻaleṉa niṉaiyu nīri ṉī<supplied>ḷi</supplied>ṭai</l>
+        <l>maṭattakai meliyac cāay</l>
+        <l>naṭakkuṅ kolleṉa nōval yāṉē.</l>
+      </lg>
+      <lg type="translation" xml:lang="en">
+        <l corresp="3b">Thinking that </l>
+        <l corresp="9">my gold-bangled little girl whom I raised adorned with beauty,</l>
+        <l corresp="8">performing the special [ritual actions] along with [her] being born,</l>
+        <l corresp="3c">coaxing [her], </l>
+        <l corresp="1">even when she was advancing in the excellent vast mansion so that [her] anklets sparkled</l>
+        <l corresp="2">[or] throwing the ball a bit with [her] companions in the ōrai [game],</l>
+        <l corresp="3a" rend="indent4">	“won’t you come?”, </l>
+        <l corresp="7d">feeding [her], </l>
+        <l corresp="5">holding in [my] full hand a pouring flood of milk,</l>
+        <l corresp="4">resembling a big-leaved white jalap flower filled with dew,</l>
+        <l>“once you have eaten my share </l>
+        <l corresp="6-7c">[now] eat your father’s share too”,</l>
+        <l corresp="10">she has gone away now with a virtueless man!”,</l>
+        <l corresp="11">my heart remaining in pretence does not ache.</l>
+        <l corresp="18b">Thinking</l>
+        <l>“on the waterless long way, where the male of the spotted deer</l>
+        <l>that is frightened of the red dog with sharp white teeth</l>
+        <l>that are like metal [spikes] arranged in rows thinks, because the west wind </l>
+        <l>attacking with fire lifts the mature tubes from the low back of the woodapple tree</l>
+        <l corresp="12-16">with parched trunk, that it is the flute of the cowherds,</l>
+        <l>is she walking, she for whom innocence would be befitting,</l>
+        <l corresp="17f">exhausted so that she becomes weak?”, I feel pain.</l>
+      </lg>
+        </div>
+    </body>
+  </text>
+
+<!-- <standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#ANNUMBER.1-kilavi" type="apparatus">
+</standOff> --> <!-- copy KILAVI apparatus standoff here -->
+
+<!-- NOTES2 standoff --><!-- do not write two witness into one abbr tag --> 
+<!-- <standOff type="notes2" corresp="#ANNUMBER.1">
+    <note n="XX">TEXT <abbr corresp="#WITNESS"/>: TEXT</note>
+</standOff> -->
+
+<standOff xmlns="http://www.tei-c.org/ns/1.0" type="wordsplit" corresp="#AN219.2">
+<interp type="alignment" select="0">12ML45MG13MG5MG8MG68MG26M2G8MG19M2G20ML11MG40MG23MG6MG9MR32MG50MG52MR5ML35MG15MG2M,526MG</interp>
+<entry>
+<form>cīr</form>
+<def>excellence</def>
+</entry>
+<entry>
+<form>keḻu</form>
+<def>have-</def>
+</entry>
+<entry>
+<form>viyal</form>
+<def>width</def>
+<form type="sandhi">viyaṉ</form>
+</entry>
+<entry>
+<form>nakar<c type="geminated">c</c></form>
+<def>mansion</def>
+<form type="sandhi">ṉakar<c type="geminated">c</c></form>
+</entry>
+<entry>
+<form>cilampu</form>
+<def>anklet</def>
+</entry>
+<entry>
+<form>naka</form>
+<def>laugh</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>iyali</form>
+<def>moved-forward</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>ōrai</form>
+<def>Ōrai-game</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>āyamoṭu</form>
+<def>companion</def>
+<gramGrp type="affix"><m>oṭu</m><gramGrp><gram type="role">sociative</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>pantu</form>
+<def>ball</def>
+</entry>
+<entry>
+<form>ciṟit<c type="elided">u</c></form>
+<def>little-it</def>
+<form type="sandhi">ciṟit</form>
+</entry>
+<entry>
+<form>eṟiyiṉum</form>
+<def>throw-if-even</def>
+</entry>
+<entry>
+<form>vārāy-ō</form>
+<def>come-not-youō</def>
+<form type="simple">vārāy</form>
+<gramGrp type="particle"><m type="enclitic">ō</m></gramGrp>
+</entry>
+<entry>
+<form><c type="glide">v</c>eṉṟ<c type="elided">u</c></form>
+<def>said</def>
+<form type="sandhi"><c type="glide">v</c>eṉṟ</form>
+</entry>
+<entry>
+<form>ētti<c type="geminated">p</c></form>
+<def>praised</def>
+</entry>
+<entry>
+<form>pēr<c type="elided">u</c></form>
+<def>big</def>
+<form type="sandhi">pēr</form>
+</entry>
+<entry>
+<form>ilai<c type="geminated">p</c></form>
+<def>leaf</def>
+</entry>
+<entry>
+<form>pakaṉṟai</form>
+<def>jalap-tree</def>
+</entry>
+<entry>
+<form>vāl</form>
+<def>pure</def>
+<form type="sandhi">vāṉ</form>
+</entry>
+<entry>
+<form>malar<c type="geminated">p</c></form>
+<def>blossom</def>
+</entry>
+<entry>
+<form>paṉi</form>
+<def>dew</def>
+</entry>
+<entry>
+<form>niṟaintatu</form>
+<def>been-full-it</def>
+</entry>
+<entry>
+<form>pōl</form>
+<def>be-similar-</def>
+<form type="sandhi">pōṟ</form>
+</entry>
+<entry>
+<form>pāl</form>
+<def>milk</def>
+</entry>
+<entry>
+<form>pey</form>
+<def>pour-</def>
+</entry>
+<entry>
+<form>veḷḷam</form>
+<def>flood</def>
+<form type="sandhi">veḷḷañ</form>
+</entry>
+<entry>
+<form>cāl</form>
+<def>abound-</def>
+</entry>
+<entry>
+<form>kai</form>
+<def>hand</def>
+</entry>
+<entry>
+<form>paṟṟi</form>
+<def>gripped</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>eṉ</form>
+<def>my-</def>
+</entry>
+<entry>
+<form>pāṭ<c type="elided">u</c></form>
+<def>share</def>
+<form type="sandhi">pāṭ</form>
+</entry>
+<entry>
+<form>uṇṭaṉai</form>
+<def>you-ate</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>āyiṉ</form>
+<def>if</def>
+</entry>
+<entry>
+<form>oru</form>
+<def>one</def>
+</entry>
+<entry>
+<form>kāl</form>
+<def>time</def>
+</entry>
+<entry>
+<form>untai</form>
+<def>your-father</def>
+</entry>
+<entry>
+<form>pāṭ<c type="elided">u</c>-um</form>
+<def>shareum</def>
+<form type="simple">pāṭu</form>
+<form type="sandhi">pāṭ</form>
+<gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
+</entry>
+<entry>
+<form>uṇ</form>
+<def>eat</def>
+<gramGrp>
+  <gram type="role">imperative</gram>
+</gramGrp>
+</entry>
+<entry>
+<form><c type="geminated">ṇ</c>eṉṟ<c type="elided">u</c></form>
+<def>said</def>
+<form type="sandhi"><c type="geminated">ṇ</c>eṉṟ</form>
+</entry>
+<entry>
+<form>ūṭṭi<c type="geminated">p</c></form>
+<def>fed</def>
+</entry>
+<entry>
+<form>piṟantataṉ</form>
+<def>being-born-</def>
+<form type="sandhi">piṟantataṟ</form>
+</entry>
+<entry>
+<form>koṇṭ<c type="elided">u</c>-um</form>
+<def>takenum</def>
+<form type="simple">koṇṭu</form>
+<form type="sandhi">koṇṭ</form>
+<gramGrp type="particle"><m type="enclitic">um</m></gramGrp>
+</entry>
+<entry>
+<form>ciṟantavai</form>
+<def>been-superior-they</def>
+<gramGrp>
+  <gram type="role">neuter plural</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>ceytu</form>
+<def>done</def>
+<form type="sandhi">ceyti</form>
+</entry>
+<entry>
+<form>yāṉ</form>
+<def>I</def>
+</entry>
+<entry>
+<form>nalam</form>
+<def>goodness</def>
+<form type="sandhi">ṉalam</form>
+</entry>
+<entry>
+<form>puṉaint<c type="elided">u</c></form>
+<def>decorated</def>
+<form type="sandhi">puṉaint</form>
+</entry>
+<entry>
+<form>eṭutta</form>
+<def>raised-</def>
+</entry>
+<entry>
+<form><c type="glide">v</c>eṉ</form>
+<def>my-</def>
+</entry>
+<entry>
+<form>polam</form>
+<def>gold</def>
+<form type="sandhi">polan</form>
+</entry>
+<entry>
+<form>toṭi<c type="geminated">k</c></form>
+<def>bangle</def>
+</entry>
+<entry>
+<form>kuṟu</form>
+<def>short</def>
+</entry>
+<entry>
+<form>makaḷ</form>
+<def>daughter</def>
+</entry>
+<entry>
+<form>aṟaṉ</form>
+<def>duty</def>
+</entry>
+<entry>
+<form>il</form>
+<def>not-</def>
+</entry>
+<entry>
+<form>āḷaṉōṭ<c type="elided">u</c></form>
+<def>man</def>
+<form type="sandhi">āḷaṉōṭ</form>
+<gramGrp type="affix"><m>oṭu</m><gramGrp><gram type="role">sociative</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>iṟantaṉaḷ</form>
+<def>traversed-she</def>
+</entry>
+<entry>
+<form>iṉi</form>
+<def>now</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>eṉa</form>
+<def>say</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>maṟaint<c type="elided">u</c></form>
+<def>vanished</def>
+<form type="sandhi">maṟaint</form>
+</entry>
+<entry>
+<form>amaint<c type="elided">u</c></form>
+<def>become-still</def>
+<form type="sandhi">amaint</form>
+<gramGrp>
+  <gram type="role">absolutive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>irāa</form>
+<def>be-not-</def>
+</entry>
+<entry>
+<form>neñcam</form>
+<def>heart</def>
+<form type="sandhi">neñcan</form>
+</entry>
+<entry>
+<form>nōvēṉ</form>
+<def>ache-not-I</def>
+</entry>
+<entry>
+<form>poṉ</form>
+<def>metal</def>
+</entry>
+<entry>
+<form>vārntaṉṉa</form>
+<def>arranged-in-row-like-</def>
+</entry>
+<entry>
+<form>vai</form>
+<def>sharpness</def>
+</entry>
+<entry>
+<form>vāl</form>
+<def>pure</def>
+</entry>
+<entry>
+<form>eyiṟṟu</form>
+<def>tooth-</def>
+</entry>
+<entry>
+<form>cem-nāy</form>
+<def>red-dog</def>
+<form type="sandhi">cennāy</form>
+</entry>
+<entry>
+<form>verīiya</form>
+<def>frightened-</def>
+</entry>
+<entry>
+<form>pukar</form>
+<def>spot</def>
+</entry>
+<entry>
+<form>uḻai</form>
+<def>deer</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>oruttal</form>
+<def>male</def>
+</entry>
+<entry>
+<form>pori</form>
+<def>be-parched-</def>
+</entry>
+<entry>
+<form><c type="glide">y</c>arai</form>
+<def>trunk</def>
+</entry>
+<entry>
+<form>viḷaviṉ</form>
+<def>woodapple-tree</def>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>pul</form>
+<def>low</def>
+<form type="sandhi">puṉ</form>
+</entry>
+<entry>
+<form>puṟam</form>
+<def>back</def>
+<form type="sandhi">puṟa</form>
+</entry>
+<entry>
+<form>viḷai</form>
+<def>ripen-</def>
+</entry>
+<entry>
+<form>puḻal</form>
+<def>tube</def>
+</entry>
+<entry>
+<form>aḻal</form>
+<def>fire</def>
+</entry>
+<entry>
+<form>eṟi</form>
+<def>throw-</def>
+</entry>
+<entry>
+<form>kōṭai</form>
+<def>west-wind</def>
+</entry>
+<entry>
+<form>tūkkaliṉ</form>
+<def>lifting</def>
+<form type="sandhi">tūkkaliṟ</form>
+<gramGrp type="affix"><m>iṉ</m><gramGrp><gram type="role">oblique</gram></gramGrp></gramGrp>
+</entry>
+<entry>
+<form>kōvalar</form>
+<def>cowherd</def>
+<gramGrp>
+  <gram type="role">honorific</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>kuḻal</form>
+<def>flute</def>
+</entry>
+<entry>
+<form>eṉa</form>
+<def>say</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>niṉaiyum</form>
+<def>thinking-</def>
+<form type="sandhi">niṉaiyun</form>
+</entry>
+<entry>
+<form>nīr</form>
+<def>water</def>
+</entry>
+<entry>
+<form>il</form>
+<def>not-</def>
+<form type="sandhi">iṉ</form>
+</entry>
+<entry>
+<form>nīḷ</form>
+<def>grow-long-</def>
+<form type="sandhi">ṉīḷ</form>
+</entry>
+<entry>
+<form>iṭai</form>
+<def>way</def>
+</entry>
+<entry>
+<form>maṭa<c type="geminated">t</c></form>
+<def>innocence</def>
+</entry>
+<entry>
+<form>takai</form>
+<def>fitness</def>
+</entry>
+<entry>
+<form>meliya<c type="geminated">c</c></form>
+<def>soften</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>cāay</form>
+<def>exhausted</def>
+</entry>
+<entry>
+<form>naṭakkum-kol</form>
+<def>walkingkol</def>
+<form type="simple">naṭakkum</form>
+<form type="sandhi">naṭakkuṅ</form>
+<gramGrp type="particle"><m type="enclitic">kol</m></gramGrp>
+</entry>
+<entry>
+<form><c type="geminated">l</c>eṉa</form>
+<def>say</def>
+<gramGrp>
+  <gram type="role">infinitive</gram>
+</gramGrp>
+</entry>
+<entry>
+<form>nōval</form>
+<def>ache-I</def>
+</entry>
+<entry>
+<form>yāṉ-ē</form>
+<def>Iē</def>
+<form type="simple">yāṉ</form>
+<gramGrp type="particle"><m type="enclitic">ē</m></gramGrp>
+</entry>
+</standOff>
+
+<!-- <standOff xmlns="http://www.tei-c.org/ns/1.0" corresp="#ANNUMBER.1" type="apparatus">
+</standOff> -->  <!-- copy APPARATUS standoff here -->
+</TEI>
